@@ -3,6 +3,7 @@ Need to do
 * [ ] take out the data.dat to separate folder
 * [ ] use [simplemde](https://github.com/sparksuite/simplemde-markdown-editor) as page editor
 * [ ] build media insertion dialog in editor
+* [ ] infomessages as popup
 
 Maybe to do
 
