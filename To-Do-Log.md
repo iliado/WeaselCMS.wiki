@@ -10,4 +10,4 @@ Maybe to do
 
 Completed
 
-* [x] uploading documents and archives, File instead of Image
+* [x] 171213 uploading documents and archives, File instead of Image
