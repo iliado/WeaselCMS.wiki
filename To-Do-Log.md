@@ -7,3 +7,7 @@ Need to do
 Maybe to do
 
 * [ ] support for nginx (check .htaccess)
+
+Completed
+
+* [x] uploading documents and archives, File instead of Image
