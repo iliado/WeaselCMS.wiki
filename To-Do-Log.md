@@ -12,5 +12,5 @@ Maybe to do
 
 Completed
 
-* [x] 171219 data separation: site data (pages and info) put to /data/data.*, system config put to /config.php
+* [x] 171219 data separation: site data put to /data/data.*, system config put to /config.php
 * [x] 171213 uploading documents and archives, File instead of Image
